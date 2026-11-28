@@ -12,7 +12,7 @@ export const RESUME = {
   experience: [
     {
       company: 'Zorro Forge, Moca P.R.',
-      role: 'Founder & Software Architect',
+      role: 'Founder & Software Developer',
       period: 'Mar 2026 – Present',
       bullets: [
         'Architected and shipped an ecosystem of five productivity and creative desktop apps, owning the full lifecycle from design to public release.',
